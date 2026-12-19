@@ -21,7 +21,7 @@ return [
         'blogs.json' => function() {
             $criteria  = ['section' => 'blogArticle'];
             $relatedTo = array();
-
+            //removed order by criteria
             
             if ($search = Craft::$app->request->getQueryParam('search')) {
                 $criteria['search'] = $search;
