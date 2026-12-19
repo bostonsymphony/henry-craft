@@ -22,8 +22,7 @@ return [
             $criteria  = ['section' => 'blogArticle'];
             $relatedTo = array();
 
-            $criteria['orderBy'] = Craft::$app->request->getQueryParam('orderBy', ['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
-
+            
             if ($search = Craft::$app->request->getQueryParam('search')) {
                 $criteria['search'] = $search;
             }
@@ -76,8 +75,7 @@ return [
             $criteria  = ['section' => 'resources'];
             $relatedTo = array();
 
-            $criteria['orderBy'] = Craft::$app->request->getQueryParam('orderBy', ['publicDate' => SORT_DESC, 'title' => SORT_ASC]);
-
+            
             if ($search = Craft::$app->request->getQueryParam('search')) {
                 $criteria['search'] = $search;
             }
