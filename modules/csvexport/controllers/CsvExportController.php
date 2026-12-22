@@ -7,6 +7,7 @@ use craft\helpers\App;
 use craft\web\Controller;
 
 use Typesense\Client;
+use yii\web\BadRequestHttpException;
 
 use yii\web\Response;
 
@@ -48,10 +49,9 @@ class CsvExportController extends Controller
             } elseif (array_key_exists($workArchive, $params)) {
                 return $this->exportWorks($params, $workArchive);
             }
-            return json_encode($params) . "<br/><br/>" . $perfArchive;
         } 
 
-        return "Houston we have a problem";
+        throw new BadRequestHttpException();
 
     }
 
