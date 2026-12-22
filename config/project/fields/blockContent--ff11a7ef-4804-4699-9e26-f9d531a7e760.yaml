@@ -16,7 +16,7 @@ settings:
       __assoc__:
         -
           - uid
-          - 976d4ccf-4988-4c36-968c-53f396dce7f2 # Blog Article
+          - 976d4ccf-4988-4c36-968c-53f396dce7f2
   expandEntryButtons: false
   fullGraphqlData: false
   parseEmbeds: false

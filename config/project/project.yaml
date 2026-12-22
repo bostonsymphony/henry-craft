@@ -1,4 +1,4 @@
-dateModified: 1770137071
+dateModified: 1797978037
 email:
   fromEmail: info@imarc.com
   fromName: 'Padstone Craft 5'
@@ -38,8 +38,6 @@ meta:
     6a91581a-a1ff-430b-bbeb-32b131747531: Video # Video
     6bbbf1c9-7abf-470b-aefc-dd2290683a72: 'Fake Tag Group' # Fake Tag Group
     6d180003-5ba0-4422-bebb-53f81069962e: '404 Page' # 404 Page
-    07ed78bd-f9e2-4563-a544-52dfa027178e: Alert # Alert
-    8a9cd262-8604-45fd-a48d-b11f4d398ba7: 'Press Mention' # Press Mention
     8d9c514a-a4e4-41ce-9b73-4425594f2885: 'Logo Grid' # Logo Grid
     9c45b436-5b6e-489c-b3cd-4c442876d973: 'Blog Categories' # Blog Categories
     21a3840e-e64f-472b-93e4-69935cee15e0: 'CTA Card' # CTA Card
@@ -52,19 +50,14 @@ meta:
     77f762ab-419d-47e9-8b43-63754dafa72f: 'Call To Action' # Call To Action
     82fc6643-49ce-461f-b55b-af4e57933421: Code # Code
     95bdff49-0896-47d2-86bc-9fd95e4ab8c5: 'Blog Categories' # Blog Categories
-    117e786c-b219-4920-ac84-48665d61a724: 'Contact Page' # Contact Page
     200bbebe-f7e1-4fbd-ba8a-6e07e14b4c8e: 'CTA Text' # CTA Text
     341a7fb3-3ede-4a66-8e32-25c38b986f8a: 'Event Start Date' # Event Start Date
     377e43f5-bfc9-462f-a0db-51f020707423: 'Background Image' # Background Image
     507a966d-0b69-4f8e-9d31-31b6528b14a0: Images # Images
-    521b80c9-0597-4ac3-b521-5e25290be644: 'Team Page' # Team Page
     524e948c-591f-4e9e-a275-77e3e0709b86: Person # Person
-    0526dbf2-583a-4dc9-83f5-f5888101378b: Event # Event
     0587c309-76fe-4928-9be3-cb2980b7908c: 'Content Designer' # Content Designer
-    656e0885-03be-47ab-8531-be346ddbfc62: 'Resource with Detail Page' # Resource with Detail Page
     850e8e38-809a-494d-b643-efd7ff7c48e6: 'Media Sub Blocks' # Media Sub Blocks
     880ea67a-2b41-468b-b4af-0e2799aee9b3: 'Public/Sorting Date' # Public/Sorting Date
-    976d4ccf-4988-4c36-968c-53f396dce7f2: 'Blog Article' # Blog Article
     1734b2b5-03f5-435f-a92a-5b5e6125f9bc: Abstract # Abstract
     3546d0c2-4446-4f19-beb3-1e460aa375df: Eyebrow # Eyebrow
     3984cd0f-a133-49ff-94d0-63730cf1bf51: Headline # Headline
@@ -84,13 +77,10 @@ meta:
     5217297d-5931-41b9-a7a4-a797bb339952: Logos # Logos
     62914363-0465-4dbe-9846-2dd28c618817: 'Logo with Link' # Logo with Link
     69705774-001e-4d43-b76b-77eef5713301: 'Resource Types' # Resource Types
-    75857680-696a-4d59-a666-5a8b8091a36c: 'Direct Link' # Direct Link
     a4a2b151-58b8-4935-a0ac-f0dc8216e02d: Card # Card
-    a5dace26-0a0c-4f88-a4ad-63c74c424a5e: 'Blog Page' # Blog Page
     a7b59ddf-b06d-4b04-8d73-c52609ae95d3: Anchor # Anchor
     a63c9e01-02f0-422a-b717-1a8c254b0231: 'Testimonial Slider' # Testimonial Slider
     adcddd0f-78ee-4ed7-bd80-ee4a2ebf8094: 'Blog Authors' # Blog Authors
-    ae7af0c4-5df7-45d3-aa71-3888882dd594: 'News Article' # News Article
     b017f5cc-01aa-4798-b11f-6ffa8126dc06: 'Site Tagline' # Site Tagline
     b017369d-2ebc-4b60-8af4-d1777deb0450: 'Press Mention URL' # Press Mention URL
     b4fd5d6c-8267-43f3-bfed-8defac06c057: 'Testimonial Slides' # Testimonial Slides
@@ -100,16 +90,11 @@ meta:
     b9887631-08f6-49cc-aa6f-0838021677d5: 'Footer Column' # Footer Column
     bd4fb97b-3b89-49bc-9fdb-c20917cb6776: 'Featured Image' # Featured Image
     bda481fe-9876-436b-80ba-07294176972e: Cards # Cards
-    c2f04b66-544d-449f-a4de-c5605f121afd: 'Team Member' # Team Member
     c5febe1f-c523-44a4-894a-81eb0ea96691: 'Primary Navigation' # Primary Navigation
     c7e04c91-15c1-4081-8d31-44ae7bf6eae9: 'Navigation Item' # Navigation Item
     c21d6d80-e3a9-497f-ae5a-e82aafd261a6: 'Global Hero' # Global Hero
-    c46e2b3b-387a-4540-9120-ab0a15b0bbae: Homepage # Homepage
-    c59ecd1c-c856-4983-96da-bbbac954eab0: 'Basic Page' # Basic Page
     c76d791f-6a12-4609-94f8-66f12eb848fd: Quote # Quote
     c164bcf4-0226-4e9f-bfe0-ca08ad8056b5: Full # Full
-    c42320a8-209b-458c-a104-5cb1015f0efc: Author # Author
-    ca4795d4-4ac1-46d8-8a30-dea2b3369723: 'News Page' # News Page
     cb8e727f-8cfd-4234-a8aa-3e11420418cb: 'Resource Types' # Resource Types
     d6c3cdc6-9af4-4a8e-9008-56fc71426603: 'Padstone Craft 5' # Padstone Craft 5
     d26a5c7a-435f-4562-91fe-d168201e7bed: 'Footer Navigation Items' # Footer Navigation Items
@@ -125,8 +110,6 @@ meta:
     e9b06cc2-e638-47af-98b9-de75baf00165: 'Rich Text' # Rich Text
     e49eee72-0b33-43a2-81d6-31fb4ab32346: 'Alt Text' # Alt Text
     e70de5ea-2588-4113-a125-ccc9a4d5a9d2: 'Footer Utility Nav' # Footer Utility Nav
-    e737c446-0085-4bd6-b343-2d4c9e9f312e: 'Resources Page' # Resources Page
-    eed094b2-cdd9-4163-8ca6-fca978f404ad: 'Shared Sections' # Shared Sections
     eeef2caa-117b-428d-9f03-adb34907baec: 'Link Text' # Link Text
     f155fe39-4c36-418a-829b-8e9bfcd3fa1d: 'Event Location' # Event Location
     fb82e0a6-3ed1-4972-9882-da2431a7788b: Resources # Resources
